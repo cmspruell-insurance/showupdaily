@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShowUp Daily — Agent Content Pack: 30 Days of Posts, Done in Your Name</title>
+<meta name="description" content="30 days of client-facing social posts for life and final expense agents — picture cards, video scripts and captions, personalized with your name, phone, city and link. One-time $149.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230D8CA0'/><text x='50' y='72' font-size='58' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'>S</text></svg>">
+<meta property="og:title" content="ShowUp Daily — Agent Content Pack">
+<meta property="og:description" content="30 days of posts. Done. In your name. Picture cards, video scripts and captions, personalized before they reach you.">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --bg:#F6FAFA;
+    --ink:#112A36;
+    --accent:#0D8CA0;
+    --accent-dark:#086C7C;
+    --card:#FFFFFF;
+    --soft:#E2F2F5;
+    --muted:#47606B;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.55;
+  }
+  .wrap{max-width:680px;margin:0 auto;padding:0 20px;}
+  header{padding:12px 0 4px;text-align:center;}
+  .logo{font-size:24px;font-weight:800;letter-spacing:-0.5px;}
+  .logo span{color:var(--accent);}
+  .logo small{display:block;font-size:12.5px;font-weight:600;letter-spacing:.4px;color:var(--muted);text-transform:uppercase;margin-top:1px;}
+  .hero{text-align:center;padding:20px 0 8px;}
+  .hero h1{font-size:38px;line-height:1.15;font-weight:800;letter-spacing:-1px;margin:8px 0 12px;}
+  .hero .lede{font-size:20px;font-weight:700;color:var(--accent-dark);}
+  .hero p{font-size:17.5px;color:var(--muted);max-width:560px;margin:10px auto 0;}
+  .hero-img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 4px 18px rgba(17,42,54,.14);margin:22px 0 2px;}
+  .tier img.prod{display:block;width:100%;height:auto;border-radius:12px;margin-bottom:14px;}
+  .cta{display:block;margin:26px auto 8px;max-width:440px;background:var(--accent);color:#fff;
+    font-size:20px;font-weight:700;text-align:center;text-decoration:none;
+    padding:17px 24px;border-radius:999px;box-shadow:0 6px 18px rgba(13,140,160,.35);}
+  .cta:active{background:var(--accent-dark);}
+  .cta.secondary{background:#fff;color:var(--accent-dark);border:2px solid var(--accent);box-shadow:none;}
+  .cta-note{text-align:center;font-size:14px;color:var(--muted);margin-bottom:6px;}
+  section{padding:30px 0 6px;}
+  h2{font-size:26px;font-weight:800;letter-spacing:-0.5px;text-align:center;margin-bottom:18px;}
+  .inside{display:flex;flex-direction:column;gap:12px;}
+  .item{background:var(--card);border-radius:16px;padding:16px 18px;display:flex;gap:14px;
+    box-shadow:0 2px 10px rgba(17,42,54,.06);}
+  .item .tick{flex:0 0 30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:800;margin-top:2px;}
+  .item p{font-size:16px;color:var(--muted);}
+  .item p strong{color:var(--ink);}
+  .note{font-size:14.5px;color:var(--muted);text-align:center;max-width:560px;margin:16px auto 0;}
+  .samples{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+  .samples img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 2px 10px rgba(17,42,54,.12);}
+  .tiers{display:flex;flex-direction:column;gap:14px;}
+  .tier{background:var(--card);border-radius:18px;padding:22px;box-shadow:0 2px 10px rgba(17,42,54,.06);}
+  .tier.featured{border:3px solid var(--accent);}
+  .tier .tag{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;
+    background:var(--soft);color:var(--accent-dark);border-radius:999px;padding:4px 12px;margin-bottom:10px;}
+  .tier h3{font-size:21px;margin-bottom:4px;}
+  .tier .price{font-size:30px;font-weight:800;letter-spacing:-0.5px;margin:4px 0 8px;}
+  .tier .price small{font-size:15px;font-weight:600;color:var(--muted);}
+  .tier p{font-size:16px;color:var(--muted);}
+  .tier .cta{margin:18px auto 2px;}
+  .guarantee{background:var(--soft);border-radius:18px;padding:22px;text-align:center;}
+  .guarantee h2{margin-bottom:10px;}
+  .guarantee p{font-size:16.5px;color:var(--ink);max-width:540px;margin:0 auto;}
+  .faq{display:flex;flex-direction:column;gap:12px;}
+  .qa{background:var(--card);border-radius:16px;padding:16px 18px;box-shadow:0 2px 10px rgba(17,42,54,.06);}
+  .qa h3{font-size:17px;margin-bottom:4px;}
+  .qa p{font-size:15.5px;color:var(--muted);}
+  footer{padding:30px 0 26px;text-align:center;}
+  footer .logo{font-size:19px;}
+  footer p{font-size:13px;color:var(--muted);margin-top:6px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="logo">ShowUp <span>Daily</span><small>Tools for agents who post</small></div>
+  </header>
+
+  <div class="hero">
+    <h1>30 Days of Posts. Done. In Your Name.</h1>
+    <p class="lede">You're a good agent. You're just invisible online.</p>
+    <p>Every agent knows they should post. Almost none do — not because they're lazy, but because writing a month of posts that don't sound like a sales pitch takes hours nobody has between calls.</p>
+    <p>This is the system I post with every day, packaged for your business: <strong>30 days of client-facing content — picture cards and video scripts, captions written, your name, phone, city and link already on them.</strong> You post one a day. That's the job.</p>
+    <img class="hero-img" src="images/hero-main.png" alt="An agent's desk: headset, a printed 30-day content calendar with post cards fanned across it, phone, coffee and notebook">
+    <a class="cta" href="https://buy.stripe.com/dRm00l6RS9kp8tc8rHdnW32">Get the Agent Content Pack — $149</a>
+    <p class="cta-note">One-time payment · Personalized · Delivered within 5 business days</p>
+  </div>
+
+  <section>
+    <h2>What's inside</h2>
+    <div class="inside">
+      <div class="item"><div class="tick">✓</div><p><strong>30 pieces, mapped day by day</strong> — cost truth, myth-busting, the real questions clients ask, and what actually happens to a family with no coverage.</p></div>
+      <div class="item"><div class="tick">✓</div><p><strong>Picture cards in a proven flyer format</strong> — big type, readable on a phone, your photo and your phone number.</p></div>
+      <div class="item"><div class="tick">✓</div><p><strong>Video scripts written to be filmed on your phone</strong> — 40 seconds each, in plain talk, no teleprompter voice.</p></div>
+      <div class="item"><div class="tick">✓</div><p><strong>Every caption written for you</strong> — hook first, ends with a question people actually answer, and the link placed where the platforms won't bury it.</p></div>
+      <div class="item"><div class="tick">✓</div><p><strong>The Make It Yours guide</strong> — ten minutes of setup, once.</p></div>
+      <div class="item"><div class="tick">✓</div><p><strong>Your details baked in before delivery</strong> — not a blank template you have to fight with in Canva.</p></div>
+    </div>
+    <p class="note">One honest note on the cost content: the pack talks about funeral costs the way clients understand them — "the average funeral runs five figures" — instead of one city's price range, so it stays true in your market, wherever that is.</p>
+  </section>
+
+  <section>
+    <h2>See exactly what arrives</h2>
+    <div class="samples">
+      <img src="images/sample-1-five-figures.jpg" alt="Sample picture card: Five Figures — the average funeral runs five figures">
+      <img src="images/sample-2-retiring.jpg" alt="Sample picture card: Retiring — your work policy doesn't retire with you">
+      <img src="images/sample-3-the-bill.jpg" alt="Sample picture card: Who Gets the Bill — what happens with no coverage">
+      <img src="images/sample-4-waiting.jpg" alt="Sample picture card: Waiting to Get Healthier — a real client question">
+      <img src="images/sample-5-script-five-figures.jpg" alt="Sample video script cover: Five Figures">
+      <img src="images/sample-6-script-waiting.jpg" alt="Sample video script cover: Waiting to Get Healthier">
+    </div>
+    <p class="note">These samples carry placeholder details. Yours arrive with your name, phone, city, link and photo already on them. The full scripts are in the pack.</p>
+  </section>
+
+  <section>
+    <h2>Who it's for</h2>
+    <p class="note" style="font-size:16.5px;color:var(--ink);">Licensed life and final expense agents who sell by phone or in the home, post rarely or never, and don't have a marketing person. If you already post daily and love it, you don't need this.</p>
+  </section>
+
+  <section>
+    <h2>Price</h2>
+    <div class="tiers">
+      <div class="tier featured">
+        <img class="prod" src="images/product-content-pack.png" alt="A thick fan of printed post cards beside a laptop showing the month's content calendar">
+        <span class="tag">The Pack</span>
+        <h3>Agent Content Pack</h3>
+        <div class="price">$149 <small>one time</small></div>
+        <p>Your full 30 days — picture cards, video scripts and captions — personalized and delivered within 5 business days of sending your details.</p>
+        <a class="cta" href="https://buy.stripe.com/dRm00l6RS9kp8tc8rHdnW32">Get the Pack — $149</a>
+      </div>
+      <div class="tier">
+        <span class="tag">Optional add-on</span>
+        <h3>Fresh Month</h3>
+        <div class="price">$79<small>/month</small></div>
+        <p>A new 30 days every month, new angles, your details already on file. Cancel anytime by replying to any email.</p>
+        <a class="cta secondary" href="https://buy.stripe.com/3cI8wR7VW0NT7p8gYddnW33">Add Fresh Month — $79/mo</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>The rest of the toolkit</h2>
+    <div class="tiers">
+      <div class="tier">
+        <img class="prod" src="images/product-follow-up-pack.png" alt="Printed postcards, a welcome letter in an envelope and callback script pages on an agent's desk">
+        <span class="tag">Never lose a lead</span>
+        <h3>Follow-Up Pack</h3>
+        <div class="price">$99 <small>one time</small></div>
+        <p>The paper system for the leads who said "not yet": callback scripts for day 1, 3, 7 and 30, a three-postcard sequence that stops the moment someone says no, the welcome letter for new clients, and the honest way to ask for reviews. Print it, keep it by the phone.</p>
+        <p class="cta-note">First access goes to Content Pack buyers.</p>
+      </div>
+      <div class="tier">
+        <img class="prod" src="images/product-card-service.png" alt="A stack of handwritten-style thank-you cards with envelopes and stamps, one open showing a handwritten Thank you">
+        <span class="tag">Done for you, monthly</span>
+        <h3>Thank-You Card Service</h3>
+        <div class="price">$69<small>/month and up</small></div>
+        <p>Handwritten-style thank-you, birthday and sympathy cards mailed to your clients for you — welcome cards when a policy lands, a card on their birthday, the right card when someone dies. You sell; your clients hear from you all year. Your client list is used only for your mailings — never marketed to, never shared.</p>
+        <p class="cta-note">First access goes to Content Pack buyers.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="guarantee">
+      <h2>The 7-day guarantee</h2>
+      <p>Post the first week. If it's not for you — the voice, the format, any reason — email me within 7 days of delivery and I'll refund you in full. No forms, no exit interview. The content is personalized, so I can't resell yours; the risk is mine, which is how it should be.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Questions</h2>
+    <div class="faq">
+      <div class="qa"><h3>Is this going to sound like me?</h3><p>It's written the way agents actually talk to clients — plain, warm, no hype. And the guide shows you how to swap the closing line and any wording for your own voice. Your name, city and photo are on every piece.</p></div>
+      <div class="qa"><h3>Does it promise me leads or sales?</h3><p>No. Anyone who promises you leads from organic posts is selling you something. This gives you a month of showing up like a professional, every day, in front of the people who will need you. That's the part that's actually in your control.</p></div>
+      <div class="qa"><h3>What do you need from me?</h3><p>Five things, on one short form after checkout: your name as you want it printed, phone, city, your booking or website link, and one good photo of you. That's it.</p></div>
+      <div class="qa"><h3>How fast do I get it?</h3><p>Within 5 business days of your form arriving. Most packs go out in 2–3.</p></div>
+    </div>
+    <a class="cta" href="https://buy.stripe.com/dRm00l6RS9kp8tc8rHdnW32">Get the Agent Content Pack — $149</a>
+    <p class="cta-note">7-day full refund guarantee · Delivered within 5 business days</p>
+  </section>
+
+  <footer>
+    <div class="logo">ShowUp <span>Daily</span></div>
+    <p>30 days of posts. Done. In your name.</p>
+    <p>© 2026 Flutter Bean LLC</p>
+  </footer>
+
+</div>
+</body>
+</html>
