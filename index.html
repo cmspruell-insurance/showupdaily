@@ -72,6 +72,17 @@
   .qa{background:var(--card);border-radius:16px;padding:16px 18px;box-shadow:0 2px 10px rgba(17,42,54,.06);}
   .qa h3{font-size:17px;margin-bottom:4px;}
   .qa p{font-size:15.5px;color:var(--muted);}
+  .demo-box{max-height:560px;overflow-y:auto;-webkit-overflow-scrolling:touch;background:var(--card);border-radius:16px;box-shadow:0 2px 10px rgba(17,42,54,.06);padding:18px;text-align:left;}
+  .demo-box h3{font-size:18px;margin:14px 0 6px;}
+  .demo-box h3:first-child{margin-top:0;}
+  .demo-box p{font-size:15px;color:var(--muted);margin-bottom:8px;white-space:pre-wrap;}
+  .demo-box p strong{color:var(--ink);}
+  .demo-table{width:100%;border-collapse:collapse;font-size:13.5px;margin:8px 0 4px;}
+  .demo-table th,.demo-table td{padding:6px 8px;border-bottom:1px solid var(--soft);text-align:left;vertical-align:top;}
+  .demo-table th{color:var(--accent-dark);font-size:12px;text-transform:uppercase;letter-spacing:.5px;}
+  .demo-box details{border:1px solid var(--soft);border-radius:12px;padding:10px 14px;margin:10px 0;}
+  .demo-box summary{font-weight:700;cursor:pointer;font-size:15.5px;color:var(--ink);}
+  .demo-hint{text-align:center;font-size:13px;color:var(--muted);margin-top:8px;}
   footer{padding:30px 0 26px;text-align:center;}
   footer .logo{font-size:19px;}
   footer p{font-size:13px;color:var(--muted);margin-top:6px;}
@@ -92,6 +103,7 @@
     <img class="hero-img" src="images/hero-main.png" alt="An agent's desk: headset, a printed 30-day content calendar with post cards fanned across it, phone, coffee and notebook">
     <a class="cta" href="https://buy.stripe.com/dRm00l6RS9kp8tc8rHdnW32">Get the Agent Content Pack — $149</a>
     <p class="cta-note">One-time payment · Personalized · Delivered within 5 business days</p>
+    <p class="cta-note">Not ready? <a href="#demo" style="color:var(--accent-dark);font-weight:700;">Preview a real sample month first — free, no email needed ↓</a></p>
   </div>
 
   <section>
@@ -119,6 +131,172 @@
     </div>
     <p class="note">These samples carry placeholder details. Yours arrive with your name, phone, city, link and photo already on them. The full scripts are in the pack.</p>
   </section>
+  <section id="demo">
+    <h2>Preview a real sample month</h2>
+    <p class="note" style="margin:0 auto 14px;">Read the actual month before you spend a dollar — the full 30-day calendar, plus the finished sample pieces (★) written out in full, exactly as they arrive. Scroll inside the box.</p>
+    <div class="demo-box" tabindex="0" aria-label="Scrollable preview of a sample month of agent content">
+      <h3>The 30-day calendar</h3>
+      <p>One piece a day: picture card or 40-second video, caption written, link in the first comment. The rotation never runs the same door twice in a row. ★ = finished sample, included in full below.</p>
+      <table class="demo-table">
+        <tr><th>Day</th><th>Type</th><th>Angle</th><th>Headline</th></tr>
+          <tr><td>1</td><td>Card</td><td>Cost Truth</td><td>FIVE FIGURES ★</td></tr>
+          <tr><td>2</td><td>Video</td><td>Real Questions</td><td>“CAN I WAIT UNTIL I’M HEALTHIER?” ★ script</td></tr>
+          <tr><td>3</td><td>Card</td><td>Mistakes &amp; Myths</td><td>YOUR BENEFICIARY IS WHO?</td></tr>
+          <tr><td>4</td><td>Card</td><td>Story</td><td>THE WORST WEEK</td></tr>
+          <tr><td>5</td><td>Video</td><td>Cost Truth</td><td>“WHAT A FUNERAL ACTUALLY COSTS”</td></tr>
+          <tr><td>6</td><td>Card</td><td>Real Questions</td><td>I’M ON A FIXED INCOME</td></tr>
+          <tr><td>7</td><td>Card</td><td>Without Coverage</td><td>THE GOFUNDME PROBLEM</td></tr>
+          <tr><td>8</td><td>Video</td><td>Mistakes &amp; Myths</td><td>“SOCIAL SECURITY PAYS FOR IT”</td></tr>
+          <tr><td>9</td><td>Card</td><td>Cost Truth</td><td>CREMATION ISN’T FREE EITHER</td></tr>
+          <tr><td>10</td><td>Card</td><td>Real Questions</td><td>WHAT IF I OUTLIVE IT?</td></tr>
+          <tr><td>11</td><td>Video</td><td>Story</td><td>“THE DRAWER EVERY FAMILY HAS”</td></tr>
+          <tr><td>12</td><td>Card</td><td>Mistakes &amp; Myths</td><td>RETIRING? ★</td></tr>
+          <tr><td>13</td><td>Card</td><td>Cost Truth</td><td>PRICES DON’T GO DOWN</td></tr>
+          <tr><td>14</td><td>Video</td><td>Real Questions</td><td>“I ALREADY HAVE A POLICY”</td></tr>
+          <tr><td>15</td><td>Card</td><td>Without Coverage</td><td>WHO GETS THE BILL? ★</td></tr>
+          <tr><td>16</td><td>Card</td><td>Life Around It</td><td>FOR YOUR GRANDKIDS</td></tr>
+          <tr><td>17</td><td>Video</td><td>Mistakes &amp; Myths</td><td>“I’M TOO YOUNG FOR THIS”</td></tr>
+          <tr><td>18</td><td>Card</td><td>Cost Truth</td><td>THE FIRST 48 HOURS</td></tr>
+          <tr><td>19</td><td>Card</td><td>Real Questions</td><td>WAITING TO GET HEALTHIER? ★</td></tr>
+          <tr><td>20</td><td>Video</td><td>Without Coverage</td><td>“THE KITCHEN TABLE CONVERSATION”</td></tr>
+          <tr><td>21</td><td>Card</td><td>Mistakes &amp; Myths</td><td>PRE-EXISTING? STILL OPTIONS</td></tr>
+          <tr><td>22</td><td>Card</td><td>Cost Truth</td><td>WHAT $30 A MONTH BUYS</td></tr>
+          <tr><td>23</td><td>Video</td><td>Real Questions</td><td>“HOW MUCH DO I ACTUALLY NEED?”</td></tr>
+          <tr><td>24</td><td>Card</td><td>Story</td><td>SHE HANDLED EVERYTHING</td></tr>
+          <tr><td>25</td><td>Card</td><td>Mistakes &amp; Myths</td><td>A WILL ISN’T A FUNERAL PLAN</td></tr>
+          <tr><td>26</td><td>Video</td><td>Cost Truth</td><td>“BURIAL VS. CREMATION — THE REAL MATH”</td></tr>
+          <tr><td>27</td><td>Card</td><td>Real Questions</td><td>CAN MY KIDS TAKE IT OUT ON ME?</td></tr>
+          <tr><td>28</td><td>Card</td><td>Without Coverage</td><td>DON’T LEAVE A BILL</td></tr>
+          <tr><td>29</td><td>Video</td><td>Life Around It</td><td>“WHY I DO THIS WORK” (you film your own why)</td></tr>
+          <tr><td>30</td><td>Card</td><td>Cost Truth</td><td>START WITH THE NUMBER</td></tr>
+      </table>
+      <p><strong>Angles used:</strong> Cost Truth ×8 · Real Questions ×7 · Mistakes &amp; Myths ×6 · Without Coverage ×4 · Story ×3 · Life Around It ×2. The other 24 pieces are produced to order, personalized with your name, phone, city, link and photo before delivery.</p>
+
+      <h3>The finished samples, in full</h3>
+
+      <details>
+        <summary>Day 1 · Card — “FIVE FIGURES” (Cost Truth): the caption</summary>
+        <p><strong>Caption:</strong>
+Nobody guesses this number right.
+
+The average funeral in America now runs five figures — funeral home, burial or cremation, the plot, the headstone, the flowers, all of it. Most families I talk to guess about half of what it really costs.
+
+That’s the whole point of a small final expense policy: a bill that size never lands on your kids. A policy most people can actually afford covers it — if it’s in place before it’s needed.
+
+Send this to the person in your family who would end up handling everything.
+
+Be honest: what did you think a funeral costs, before you read this? Save this so the real number is there when your family needs it.
+
+— Your Name, [Your City] • [Your Phone]</p>
+        <p><strong>First comment:</strong>
+Start here: [your link] — a free review takes about 15 minutes by phone, and there’s no obligation either way. — Your Name</p>
+      </details>
+
+      <details>
+        <summary>Day 12 · Card — “RETIRING?” (Mistakes &amp; Myths): the caption</summary>
+        <p><strong>Caption:</strong>
+Your work policy doesn’t retire with you.
+
+That’s the myth I hear most: “I’ve got life insurance through my job.” Most people do — right up until their last day. Group coverage usually ends when the job does, and what’s left is whatever you own yourself.
+
+The fix is simple, and it’s cheaper before your last day than after: a small policy with your name on it, that no employer can switch off.
+
+Send this to someone counting down to retirement.
+
+When is your last day — and do you know what coverage walks out the door with you? Save this for the week you find out.
+
+— Your Name, [Your City] • [Your Phone]</p>
+        <p><strong>First comment:</strong>
+Start here: [your link] — a free review takes about 15 minutes by phone, and there’s no obligation either way. — Your Name</p>
+      </details>
+
+      <details>
+        <summary>Day 15 · Card — “WHO GETS THE BILL?” (Without Coverage): the caption</summary>
+        <p><strong>Caption:</strong>
+When there’s no policy, the bill doesn’t disappear. It gets a name on it.
+
+Usually it’s a daughter. Sometimes it’s three kids splitting a payment plan, or a loan taken out in the worst week of their lives. I’ve watched families do the math at the kitchen table while they’re still making funeral arrangements.
+
+A small final expense policy takes your name off that bill. That’s all it is — one less thing your family has to figure out while they’re grieving.
+
+Send this to your brother or sister — the one you’d be splitting that bill with.
+
+If your family got that call tomorrow, whose name would be on the bill? Save this before the answer is “mine.”
+
+— Your Name, [Your City] • [Your Phone]</p>
+        <p><strong>First comment:</strong>
+Start here: [your link] — a free review takes about 15 minutes by phone, and there’s no obligation either way. — Your Name</p>
+      </details>
+
+      <details>
+        <summary>Day 19 · Card — “WAITING TO GET HEALTHIER?” (Real Questions): the caption</summary>
+        <p><strong>Caption:</strong>
+Can I wait until I’m healthier?
+
+It’s a real question from a real call, so here’s the complete answer: coverage is priced on the health you have today, not the health you hope for later.
+
+Waiting can move you from full coverage that starts right away, to coverage that phases in over a couple of years — or close the door entirely. There are even options that ask no health questions at all. The time to ask is while the most doors are still open to you.
+
+No pressure and no obligation — a 15-minute call tells you which options fit you today.
+
+Send this to someone who keeps saying “I’ll do it when I’m healthier.”
+
+Be honest: is there a health change you’re waiting on before you’d even ask? Save this for the day you stop waiting.
+
+— Your Name, [Your City] • [Your Phone]</p>
+        <p><strong>First comment:</strong>
+Start here: [your link] — a free review takes about 15 minutes by phone, and there’s no obligation either way. — Your Name</p>
+      </details>
+
+      <details>
+        <summary>Day 1 · Video script — “FIVE FIGURES” (35–45 seconds)</summary>
+        <p><strong>Format:</strong> vertical 9:16. Film yourself on your phone, or read it as a voiceover over the included Cost Truth card. On-screen title (first 3 seconds, big bold text): FIVE FIGURES
+
+[0–3s, on camera, hold up one hand]
+“Quick question. What does a funeral cost?”
+
+[3–12s]
+“Whatever number you just said — it’s probably about half the real one. The average funeral in this country now runs five figures. Funeral home, burial or cremation, the plot, the stone, the flowers. It adds up fast.”
+
+[12–28s]
+“And here’s the part nobody tells you: that bill shows up in the first week. Before the house is sorted out. Before anything is settled. Somebody in your family is standing at a counter, doing math, while they’re grieving.”
+
+[28–40s]
+“A small final expense policy exists for exactly that week. It pays fast, it pays your family directly, and most people are surprised what it costs a month. The link is in the first comment — a review takes about fifteen minutes.”
+
+[Close, on screen + spoken]
+“Plan today, so they don’t pay tomorrow.”
+
+<strong>Filming notes:</strong> medium shot or wider — the viewer should always be able to tell where you are. No looping backgrounds. Speak it like a phone call, not a commercial.</p>
+      </details>
+
+      <details>
+        <summary>Day 2 · Video script — “WAITING TO GET HEALTHIER?” (35–45 seconds)</summary>
+        <p><strong>Format:</strong> vertical 9:16, on camera, or voiceover over the included Real Questions card. On-screen title (first 3 seconds, big bold text): WAITING TO GET HEALTHIER?
+
+[0–4s, on camera]
+“Somebody asked me this week: ‘Can I wait until I’m healthier?’”
+
+[4–16s]
+“Here’s the honest answer. Coverage is priced on the health you have today — not the health you’re hoping for later. And waiting doesn’t pause the clock. It can move you from coverage that starts right away… to coverage that phases in over a couple of years… or no coverage at all.”
+
+[16–30s]
+“What surprises people is how many doors are still open right now. Healthy? Full coverage from day one. Some health issues? Still options. Serious issues? There are even policies that ask no health questions at all.”
+
+[30–42s]
+“Asking costs you a fifteen-minute phone call. Waiting can cost you the door itself. My link is in the first comment — we’ll find out which options fit you today, no pressure either way.”
+
+[Close, on screen + spoken]
+“Plan today, so they don’t pay tomorrow.”
+
+<strong>Filming notes:</strong> medium shot or wider. Calm pace — this one lands on trust, not energy. Never promise approval or a price on camera; every carrier decides that.</p>
+      </details>
+
+      <p>Captions are hook-first, and the link goes in the FIRST COMMENT only, never in the caption body — that keeps reach up on Facebook, Instagram, Threads and TikTok, and keeps LinkedIn posts link-free. In your pack, every [bracketed placeholder] arrives already replaced with your details.</p>
+    </div>
+    <p class="demo-hint">That’s the real thing — samples from the actual pack, not mockups. Yours arrive with your name, phone, city, link and photo on them.</p>
+  </section>
+
 
   <section>
     <h2>Who it's for</h2>
